@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm George  
+### ☁️ Azure DevOps Enthusiast | 🐳 Docker | 🔧 CI/CD | 🧠 Continuous Learner  
 
-<!--
-**George-gs56/George-gs56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **About Me**  
+- 🎓 Completed Azure DevOps Course  
+- 🧩 Interested in Cloud, Automation, and Infrastructure as Code  
+- 💻 Practicing Git, Docker, and Azure Pipelines daily  
+- 🧠 Exploring Terraform & Kubernetes basics  
 
-Here are some ideas to get you started:
+🌐 **Tech Stack**  
+- **Cloud:** Azure  
+- **DevOps Tools:** Azure DevOps (Repos, Pipelines, Boards), Git, Docker, Terraform (beginner)  
+- **Programming:** Python, Shell  
+- **CI/CD:** YAML Pipelines, GitHub Actions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 **My Projects**  
+- 🚀 *CI/CD Pipeline for React web applications using Azure Pipelines*  
+- 🐳 *Dockerized Node.js App with Automated Build*  
+- ☁️ *Terraform Script for Azure VM Deployment*  
+
+📫 **Connect with Me**  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/george-r-87104a282/)  
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/George-gs56)]
+
+⭐ *“Keep learning, keep building — the cloud is your playground!”*  
